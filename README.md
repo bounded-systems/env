@@ -11,7 +11,7 @@ the real environment.
 ## Install
 
 ```sh
-npm install @bounded-systems/env
+npx jsr add @bounded-systems/env
 ```
 
 ## Usage
